@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 4</title>
-<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 4 (욥기 1~42장)">
+<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 4 (욥기 1~42장 · 전도서 1~12장 · 아가 1~8장)">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -33,13 +33,19 @@
 <body>
 <main>
   <h1>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 4</h1>
-  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(욥기 1~42장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-3/">오디오 저장소 3</a>에 있습니다.</p>
+  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(욥기 1~42장 · 전도서 1~12장 · 아가 1~8장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-3/">오디오 저장소 3</a>에 있습니다.</p>
   <a class="app" href="https://zusarang1925-sketch.github.io/warm-church-bible-2027/">따뜻한 말씀한끼 앱 열기</a>
 
   <h2>욥기 1~42장</h2>
   <ul id="job"></ul>
 
-  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 42장</footer>
+  <h2>전도서 1~12장</h2>
+  <ul id="ecc"></ul>
+
+  <h2>아가 1~8장</h2>
+  <ul id="song"></ul>
+
+  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 62장</footer>
 </main>
 <script>
 (function () {
@@ -53,6 +59,16 @@
     [38, '3분 36초'], [39, '3분 6초'], [40, '2분 13초'], [41, '2분 52초'], [42, '2분 33초']
   ];
   renderList('job', '욥기', 'job', job);
+  var ecc = [
+    [1, '2분 8초'], [2, '4분 2초'], [3, '2분 40초'], [4, '2분 10초'], [5, '2분 48초'], [6, '1분 41초'], [7, '3분 16초'],
+    [8, '2분 36초'], [9, '3분 17초'], [10, '2분 4초'], [11, '1분 21초'], [12, '1분 56초']
+  ];
+  renderList('ecc', '전도서', 'ecclesiastes', ecc);
+  var song = [
+    [1, '1분 54초'], [2, '2분 1초'], [3, '1분 19초'], [4, '2분 16초'], [5, '2분 31초'], [6, '1분 51초'], [7, '1분 47초'],
+    [8, '2분 5초']
+  ];
+  renderList('song', '아가', 'songofsongs', song);
   function renderList(id, name, slug, rows) {
     var ul = document.getElementById(id);
     rows.forEach(function (d) {
