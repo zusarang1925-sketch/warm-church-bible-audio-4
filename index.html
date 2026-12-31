@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 4</title>
-<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 4 (욥기 1~42장 · 전도서 1~12장 · 아가 1~8장)">
+<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 4 (욥기 1~42장 · 전도서 1~12장 · 아가 1~8장 · 이사야 1~33장)">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 4</h1>
-  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(욥기 1~42장 · 전도서 1~12장 · 아가 1~8장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-3/">오디오 저장소 3</a>에 있습니다.</p>
+  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(욥기 1~42장 · 전도서 1~12장 · 아가 1~8장 · 이사야 1~33장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-3/">오디오 저장소 3</a>에 있습니다.</p>
   <a class="app" href="https://zusarang1925-sketch.github.io/warm-church-bible-2027/">따뜻한 말씀한끼 앱 열기</a>
 
   <h2>욥기 1~42장</h2>
@@ -45,7 +45,10 @@
   <h2>아가 1~8장</h2>
   <ul id="song"></ul>
 
-  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 62장</footer>
+  <h2>이사야 1~33장</h2>
+  <ul id="isa"></ul>
+
+  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 95장</footer>
 </main>
 <script>
 (function () {
@@ -69,6 +72,15 @@
     [8, '2분 5초']
   ];
   renderList('song', '아가', 'songofsongs', song);
+  var isa = [
+    [1, '4분 38초'], [2, '2분 55초'], [3, '2분 58초'], [4, '1분 1초'], [5, '4분 49초'], [6, '2분 6초'], [7, '3분 14초'],
+    [8, '3분 27초'], [9, '3분 25초'], [10, '4분 45초'], [11, '2분 27초'], [12, '52초'], [13, '2분 59초'],
+    [14, '4분 44초'], [15, '1분 13초'], [16, '2분 22초'], [17, '2분 12초'], [18, '1분 18초'], [19, '3분 36초'],
+    [20, '1분 6초'], [21, '2분 16초'], [22, '3분 30초'], [23, '2분 45초'], [24, '3분 15초'], [25, '2분 4초'],
+    [26, '3분 0초'], [27, '2분 6초'], [28, '4분 45초'], [29, '3분 51초'], [30, '6분 2초'], [31, '1분 51초'],
+    [32, '2분 24초'], [33, '3분 39초']
+  ];
+  renderList('isa', '이사야', 'isaiah', isa);
   function renderList(id, name, slug, rows) {
     var ul = document.getElementById(id);
     rows.forEach(function (d) {
