@@ -5,7 +5,7 @@ AI 성우 낭독 MP3 파일을 실어 두는 무료 GitHub Pages 저장소입니
 
 - 주소: https://zusarang1925-sketch.github.io/warm-church-bible-audio-4/
 - 파일 위치: `media/audio/`
-- 수록: **욥기 1~42장 (42장) · 전도서 1~12장 (12장) · 아가 1~8장 (8장) · 이사야 1~66장 (66장) · 예레미야 1~52장 (52장) · 예레미야애가 1~5장 (5장) · 에스겔 1~48장 (48장) · 다니엘 1~12장 (12장) · 호세아 1~14장 (14장) · 요엘 1~3장 (3장) · 아모스 1~9장 (9장)** — 총 271장
+- 수록: **욥기 1~42장 (42장) · 전도서 1~12장 (12장) · 아가 1~8장 (8장) · 이사야 1~66장 (66장) · 예레미야 1~52장 (52장) · 예레미야애가 1~5장 (5장) · 에스겔 1~48장 (48장) · 다니엘 1~12장 (12장) · 호세아 1~14장 (14장) · 요엘 1~3장 (3장) · 아모스 1~9장 (9장) · 오바댜 1장 (1장) · 요나 1~4장 (4장)** — 총 276장
 - 사양: 단일 성우 `ko-kr-assistant-5` · `48kbps` mono `24kHz` MP3 · `-18.5 LUFS` · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독
 - 이전 저장소 1: https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/
 - 이전 저장소 2: https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/
@@ -25,5 +25,7 @@ AI 성우 낭독 MP3 파일을 실어 두는 무료 GitHub Pages 저장소입니
 | 호세아 | 1~14장 | `media/audio/hosea-01.mp3` ~ `hosea-14.mp3` |
 | 요엘 | 1~3장 | `media/audio/joel-01.mp3` ~ `joel-03.mp3` |
 | 아모스 | 1~9장 | `media/audio/amos-01.mp3` ~ `amos-09.mp3` |
+| 오바댜 | 1장 | `media/audio/obadiah-01.mp3` |
+| 요나 | 1~4장 | `media/audio/jonah-01.mp3` ~ `jonah-04.mp3` |
 
 설치·회원가입·광고 없음 · 교인 누구나 무료로 들을 수 있습니다.

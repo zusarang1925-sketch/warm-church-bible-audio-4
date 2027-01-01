@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 4</title>
-<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 4 (욥기 1~42장 · 전도서 1~12장 · 아가 1~8장 · 이사야 1~66장 · 예레미야 1~52장 · 예레미야애가 1~5장 · 에스겔 1~48장 · 다니엘 1~12장 · 호세아 1~14장 · 요엘 1~3장 · 아모스 1~9장)">
+<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 4 (욥기 1~42장 · 전도서 1~12장 · 아가 1~8장 · 이사야 1~66장 · 예레미야 1~52장 · 예레미야애가 1~5장 · 에스겔 1~48장 · 다니엘 1~12장 · 호세아 1~14장 · 요엘 1~3장 · 아모스 1~9장 · 오바댜 1장 · 요나 1~4장)">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 4</h1>
-  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(욥기 1~42장 · 전도서 1~12장 · 아가 1~8장 · 이사야 1~66장 · 예레미야 1~52장 · 예레미야애가 1~5장 · 에스겔 1~48장 · 다니엘 1~12장 · 호세아 1~14장 · 요엘 1~3장 · 아모스 1~9장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-3/">오디오 저장소 3</a>에 있습니다.</p>
+  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(욥기 1~42장 · 전도서 1~12장 · 아가 1~8장 · 이사야 1~66장 · 예레미야 1~52장 · 예레미야애가 1~5장 · 에스겔 1~48장 · 다니엘 1~12장 · 호세아 1~14장 · 요엘 1~3장 · 아모스 1~9장 · 오바댜 1장 · 요나 1~4장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-3/">오디오 저장소 3</a>에 있습니다.</p>
   <a class="app" href="https://zusarang1925-sketch.github.io/warm-church-bible-2027/">따뜻한 말씀한끼 앱 열기</a>
 
   <h2>욥기 1~42장</h2>
@@ -69,7 +69,13 @@
   <h2>아모스 1~9장</h2>
   <ul id="amo"></ul>
 
-  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 271장</footer>
+  <h2>오바댜 1장</h2>
+  <ul id="oba"></ul>
+
+  <h2>요나 1~4장</h2>
+  <ul id="jon"></ul>
+
+  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 276장</footer>
 </main>
 <script>
 (function () {
@@ -154,6 +160,14 @@
     [8, '2분 11초'], [9, '2분 43초']
   ];
   renderList('amo', '아모스', 'amos', amo);
+  var oba = [
+    [1, '3분 40초']
+  ];
+  renderList('oba', '오바댜', 'obadiah', oba);
+  var jon = [
+    [1, '2분 40초'], [2, '1분 22초'], [3, '1분 22초'], [4, '1분 46초']
+  ];
+  renderList('jon', '요나', 'jonah', jon);
   function renderList(id, name, slug, rows) {
     var ul = document.getElementById(id);
     rows.forEach(function (d) {
