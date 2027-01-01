@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 4</title>
-<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 4 (욥기 1~42장 · 전도서 1~12장 · 아가 1~8장 · 이사야 1~66장 · 예레미야 1~52장 · 예레미야애가 1~5장 · 에스겔 1~48장)">
+<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 4 (욥기 1~42장 · 전도서 1~12장 · 아가 1~8장 · 이사야 1~66장 · 예레미야 1~52장 · 예레미야애가 1~5장 · 에스겔 1~48장 · 다니엘 1~12장)">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 4</h1>
-  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(욥기 1~42장 · 전도서 1~12장 · 아가 1~8장 · 이사야 1~66장 · 예레미야 1~52장 · 예레미야애가 1~5장 · 에스겔 1~48장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-3/">오디오 저장소 3</a>에 있습니다.</p>
+  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(욥기 1~42장 · 전도서 1~12장 · 아가 1~8장 · 이사야 1~66장 · 예레미야 1~52장 · 예레미야애가 1~5장 · 에스겔 1~48장 · 다니엘 1~12장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-3/">오디오 저장소 3</a>에 있습니다.</p>
   <a class="app" href="https://zusarang1925-sketch.github.io/warm-church-bible-2027/">따뜻한 말씀한끼 앱 열기</a>
 
   <h2>욥기 1~42장</h2>
@@ -57,7 +57,10 @@
   <h2>에스겔 1~48장</h2>
   <ul id="eze"></ul>
 
-  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 233장</footer>
+  <h2>다니엘 1~12장</h2>
+  <ul id="dan"></ul>
+
+  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 245장</footer>
 </main>
 <script>
 (function () {
@@ -122,6 +125,11 @@
     [44, '4분 50초'], [45, '4분 13초'], [46, '3분 55초'], [47, '3분 37초'], [48, '5분 6초']
   ];
   renderList('eze', '에스겔', 'ezekiel', eze);
+  var dan = [
+    [1, '2분 51초'], [2, '8분 1초'], [3, '5분 38초'], [4, '7분 22초'], [5, '5분 18초'], [6, '4분 56초'], [7, '4분 53초'],
+    [8, '4분 28초'], [9, '5분 21초'], [10, '3분 16초'], [11, '7분 11초'], [12, '2분 6초']
+  ];
+  renderList('dan', '다니엘', 'daniel', dan);
   function renderList(id, name, slug, rows) {
     var ul = document.getElementById(id);
     rows.forEach(function (d) {

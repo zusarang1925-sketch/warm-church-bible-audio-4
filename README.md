@@ -5,7 +5,7 @@ AI 성우 낭독 MP3 파일을 실어 두는 무료 GitHub Pages 저장소입니
 
 - 주소: https://zusarang1925-sketch.github.io/warm-church-bible-audio-4/
 - 파일 위치: `media/audio/`
-- 수록: **욥기 1~42장 (42장) · 전도서 1~12장 (12장) · 아가 1~8장 (8장) · 이사야 1~66장 (66장) · 예레미야 1~52장 (52장) · 예레미야애가 1~5장 (5장) · 에스겔 1~48장 (48장)** — 총 233장
+- 수록: **욥기 1~42장 (42장) · 전도서 1~12장 (12장) · 아가 1~8장 (8장) · 이사야 1~66장 (66장) · 예레미야 1~52장 (52장) · 예레미야애가 1~5장 (5장) · 에스겔 1~48장 (48장) · 다니엘 1~12장 (12장)** — 총 245장
 - 사양: 단일 성우 `ko-kr-assistant-5` · `48kbps` mono `24kHz` MP3 · `-18.5 LUFS` · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독
 - 이전 저장소 1: https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/
 - 이전 저장소 2: https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/
@@ -21,5 +21,6 @@ AI 성우 낭독 MP3 파일을 실어 두는 무료 GitHub Pages 저장소입니
 | 예레미야 | 1~52장 | `media/audio/jeremiah-01.mp3` ~ `jeremiah-52.mp3` |
 | 예레미야애가 | 1~5장 | `media/audio/lamentations-01.mp3` ~ `lamentations-05.mp3` |
 | 에스겔 | 1~48장 | `media/audio/ezekiel-01.mp3` ~ `ezekiel-48.mp3` |
+| 다니엘 | 1~12장 | `media/audio/daniel-01.mp3` ~ `daniel-12.mp3` |
 
 설치·회원가입·광고 없음 · 교인 누구나 무료로 들을 수 있습니다.
